@@ -1,5 +1,7 @@
 ## Themes
 
+> WARNING: Be careful when using other people's themes as malware can be embedded into the ps1 scripts
+
 There are a few dependencies to the themes, you can download the TerminalChad font library [here]()
 
 ### Using Themes
