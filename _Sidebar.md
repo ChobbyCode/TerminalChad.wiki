@@ -1,1 +1,1 @@
-[https://github.com/ChobbyCode/TerminalChad/wiki](Home)
+[Home[(https://github.com/ChobbyCode/TerminalChad/wiki)
