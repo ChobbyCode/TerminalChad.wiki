@@ -2,7 +2,7 @@
 
 > WARNING: Be careful when using other people's themes as malware can be embedded into the ps1 scripts
 
-There are a few dependencies to the themes, you can download the TerminalChad font library [here]()
+There are a few dependencies to the themes, you can download the TerminalChad font library [here](https://github.com/ChobbyCode/TerminalChad/raw/main/src/TerminalChad/Fonts/TerminalChad-Fonts.zip)
 
 ### Using Themes
 
