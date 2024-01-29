@@ -1,3 +1,5 @@
 [Home](https://github.com/ChobbyCode/TerminalChad/wiki)
 
 [Themes](https://github.com/ChobbyCode/TerminalChad/wiki/Themes)
+    [Using Themes](https://github.com/ChobbyCode/TerminalChad/wiki/Themes#using-themes)
+    [Creating Custom Themes](https://github.com/ChobbyCode/TerminalChad/wiki/Themes#creating-your-own-theme)
