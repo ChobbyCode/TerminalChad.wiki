@@ -10,11 +10,11 @@ In TerminalChad you have themes, that is the main feature.
 
 To view the themes on your system, you can type the following command in your terminal:
 ```
-terminalchad theme
+terminalchad theme set
 ```
 You can then type the name of the theme you like the most after the command, here is an example:
 ```
-terminalchad theme retro-clean
+terminalchad theme set retro-clean
 ```
 
 ### Creating your own theme
@@ -40,3 +40,24 @@ This is the configuration file for Windows Terminal, this defines colours, keybi
 
 This is pretty self-explanatory, it's the startup text. Use some ascii text generator and then replace the contents to change your startup text 
 
+### Installing Custom Themes
+
+We may want to install other people's themes, we could do this by manually going to the theme folder and dragging themes in. Luckily, TerminalChad has a feature that allows for PackageManager-like installation of themes.
+
+There is one command:
+```
+terminalchad theme download
+```
+
+We can type the location of a theme repository after it, separating the github user's name with a dot after the repositories name.
+We then a provide it with a name to save the theme as, it's best to save it in lowercase.
+
+Here's an example:
+```
+terminalchad theme download chobbycode.gigatheme gigatheme
+```
+
+**It will automatically download from the main branch!** If you want to use the master branch type the following, **it has a -m after it**:
+```
+terminalchad theme download chobbycode.gigatheme gigatheme2 -m
+```
