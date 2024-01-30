@@ -61,3 +61,10 @@ terminalchad theme download chobbycode.gigatheme gigatheme
 ```
 terminalchad theme download chobbycode.gigatheme gigatheme2 -m
 ```
+
+## Reinstalling Default Themes
+
+To reinstall the default themes:
+```
+terminalchad theme download chobbycode.terminalchadthemes / -m
+```
